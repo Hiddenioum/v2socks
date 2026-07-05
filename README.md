@@ -2,6 +2,8 @@
 
 Convert V2Ray/Xray configurations (VLESS, VMess, Trojan, Reality) to local SOCKS5 proxies in Python.
 
+[📚 English Documentation](https://hiddenioum.github.io/v2socks/) | [📚 مستندات فارسی](https://hiddenioum.github.io/v2socks/fa/)
+
 ---
 
 ## Installation
