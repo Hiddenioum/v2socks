@@ -1,0 +1,65 @@
+site_name: v2socks
+site_url: https://hiddenioum.github.io/v2socks/
+repo_name: Hiddenioum/v2socks
+repo_url: https://github.com/Hiddenioum/v2socks
+
+theme:
+  name: material
+  font:
+    text: Vazirmatn
+    code: Fira Code
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/brightness-4
+        name: Switch to light mode
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.top
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+
+extra_css:
+  - stylesheets/extra.css
+
+plugins:
+  - search
+  - i18n:
+      languages:
+        - locale: en
+          name: English
+          default: true
+          build: true
+        - locale: fa
+          name: فارسی
+          build: true
+          nav_translations:
+            Getting Started: شروع سریع
+            Requests Integration: اتصال با Requests
+            API Reference: مستندات فنی API
+
+nav:
+  - Getting Started: index.md
+  - Requests Integration: integrations.md
+  - API Reference: api.md
+
+markdown_extensions:
+  - pymdownx.highlight:
+      anchor_linenums: true
+      line_spans: __span
+      pygments_lang_class: true
+  - pymdownx.inlinehilite
+  - pymdownx.snippets
+  - pymdownx.superfences
