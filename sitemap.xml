@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+    <url>
+        <loc>https://hiddenioum.github.io/v2socks/</loc>
+        <lastmod>2026-07-05</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hiddenioum.github.io/v2socks/"/>
+        <xhtml:link rel="alternate" hreflang="fa" href="https://hiddenioum.github.io/v2socks/fa/"/>
+    </url>
+    <url>
+        <loc>https://hiddenioum.github.io/v2socks/api/</loc>
+        <lastmod>2026-07-05</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hiddenioum.github.io/v2socks/api/"/>
+        <xhtml:link rel="alternate" hreflang="fa" href="https://hiddenioum.github.io/v2socks/fa/api/"/>
+    </url>
+    <url>
+        <loc>https://hiddenioum.github.io/v2socks/integrations/</loc>
+        <lastmod>2026-07-05</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hiddenioum.github.io/v2socks/integrations/"/>
+        <xhtml:link rel="alternate" hreflang="fa" href="https://hiddenioum.github.io/v2socks/fa/integrations/"/>
+    </url>
+    <url>
+        <loc>https://hiddenioum.github.io/v2socks/fa/</loc>
+        <lastmod>2026-07-05</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="fa" href="https://hiddenioum.github.io/v2socks/fa/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hiddenioum.github.io/v2socks/"/>
+    </url>
+    <url>
+        <loc>https://hiddenioum.github.io/v2socks/fa/api/</loc>
+        <lastmod>2026-07-05</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="fa" href="https://hiddenioum.github.io/v2socks/fa/api/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hiddenioum.github.io/v2socks/api/"/>
+    </url>
+    <url>
+        <loc>https://hiddenioum.github.io/v2socks/fa/integrations/</loc>
+        <lastmod>2026-07-05</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="fa" href="https://hiddenioum.github.io/v2socks/fa/integrations/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hiddenioum.github.io/v2socks/integrations/"/>
+    </url>
+</urlset>
